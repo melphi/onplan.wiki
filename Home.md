@@ -1,9 +1,16 @@
-Welcome to the onplan wiki!
+# onplan
+OnPlan is a Open Source low latency algorithmic trading application released under the (very permissive) BSD license.
 
-OnPlan is an Open Source high frequency algo-trading application. It is built on top of Java with the following technologies:
-- Java EE
-- Spring, Spring MVC
+It is built using Java with the following technologies:
+- Java core
+- Guice
+- Spring, Spring MVC, Spring remoting
+- Multi-threading, low latency, memory optimization
+- Maven
 - MongoDB
-- AngularJS
+- AngularJS, HTML5 frontend
 
-All the components are modular and extensible.
+In addition these functionalities are under development:
+- TA-Lib support
+- Apache Camel ESB crawler
+
